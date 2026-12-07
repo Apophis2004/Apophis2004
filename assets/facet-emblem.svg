@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="80" viewBox="0 0 160 80" role="img" aria-label="Phosphophyllite green and diamond iridescence">
+  <defs>
+    <linearGradient id="gem" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#529E90"/>
+      <stop offset=".48" stop-color="#7BC8BB"/>
+      <stop offset=".74" stop-color="#A8D9DD"/>
+      <stop offset="1" stop-color="#B9A4D8"/>
+    </linearGradient>
+    <linearGradient id="facet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#DAF0E7" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#A29AD1" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+  <path d="M78 10 101 26 95 56 71 70 51 52 55 24Z" fill="url(#facet)" stroke="url(#gem)" stroke-width="1.2"/>
+  <path d="m78 10-5 26 28-10-20 24 14 6-22-20-22 16 20 18 10-20" fill="none" stroke="url(#gem)" stroke-width=".85"/>
+  <path d="m55 24 18 12 8 14-10 20M78 10l3 40" fill="none" stroke="url(#gem)" stroke-width=".65"/>
+  <path d="m103 11 7 9-7 9-7-9Z" fill="#B9A4D8" fill-opacity=".17" stroke="#A997C9" stroke-width=".75"/>
+  <path d="m115 49 3 4-3 4-3-4Z" fill="#BE7883" fill-opacity=".85"/>
+  <path d="M36 37h8m-4-4v8M121 31h5m-2.5-2.5v5" stroke="#80B9AD" stroke-width=".8"/>
+  <path d="M22 72h116" stroke="url(#gem)" stroke-width=".5" opacity=".35"/>
+</svg>
